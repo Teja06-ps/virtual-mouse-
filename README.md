@@ -40,9 +40,9 @@ Python ‹version›.
 
 | Gesture | Action |
 |---|---|
-| ‹gesture› | Move cursor |
-| ‹gesture› | Left click |
-| ‹gesture› | Scroll |
+| Two fingers up and move  | Move cursor |
+| index finger down | Left click |
+| Two fingers up  | Scroll |
 
 ## Accuracy
 
